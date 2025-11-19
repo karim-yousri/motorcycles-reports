@@ -42,7 +42,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 39,
   "shouldTruncate": false,
-  "text": "Hello {{appsmith.user.name || appsmith.user.email}}",
+  "text": "Hello my name is karim yousry",
   "textAlign": "LEFT",
   "textColor": "#231F20",
   "topRow": 17,
